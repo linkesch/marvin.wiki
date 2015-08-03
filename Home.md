@@ -17,6 +17,6 @@ Currently available plugins:
 - [Pages](https://github.com/orthes/marvin-pages) *
 - [Users](https://github.com/orthes/marvin-users) *
 - [Articles](https://github.com/orthes/marvin-articles)
-- [*How to create a custom plugin*](https://github.com/orthes/marvin/wiki/Plugins)
+- [**How to create a custom plugin**](https://github.com/orthes/marvin/wiki/Plugins)
 
 Plugins marked with an asterisk (*) are core necessary files needed for Marvin's basic functioning.
