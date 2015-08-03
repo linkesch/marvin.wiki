@@ -40,3 +40,6 @@ $config['db']['name'] = 'marvin';
 
 $config['plugins'] = array('pages', 'users'); // Plugin initialization
 ```
+
+--
+[« Folder Structure](https://github.com/orthes/marvin/wiki/Folder-Structure) | [Usage »](https://github.com/orthes/marvin/wiki/Usage)
