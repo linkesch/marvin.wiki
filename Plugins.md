@@ -1,0 +1,1 @@
+The main idea behind Marvin is that everything is a plugin. Even a basic functionality like [Pages](https://github.com/orthes/marvin-pages) and [Users](https://github.com/orthes/marvin-users) are handled by separate plugins. You can think about plugins like they are modules. 
