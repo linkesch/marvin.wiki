@@ -4,3 +4,4 @@
 - [Configuration](https://github.com/orthes/marvin/wiki/Configuration)
 - [Usage](https://github.com/orthes/marvin/wiki/Usage)
 - [Themes](https://github.com/orthes/marvin/wiki/Themes)
+- [Plugins](https://github.com/orthes/marvin/wiki/Plugins)
