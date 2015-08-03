@@ -1,4 +1,4 @@
-The main idea behind Marvin is that everything is a plugin. Even a basic functionality like [Pages](https://github.com/orthes/marvin-pages) and [Users](https://github.com/orthes/marvin-users) are handled by separate plugins. Plugins are modules which encapsulate functionalities.
+The main idea behind Marvin is that everything is a plugin. Even a basic functionality like [Pages](https://github.com/orthes/marvin-pages) and [Users](https://github.com/orthes/marvin-users) is handled by separate plugins. Plugins are modules which encapsulate functionalities.
 
 ## Custom plugin
 
