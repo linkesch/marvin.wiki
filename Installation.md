@@ -32,7 +32,7 @@ automatically run final installation steps and you are ready to go.
 The best way to download and install Marvin is via Composer (see above), but if you're not comfortable with it,
 you can start by downloading an archive with everything included: [Download Marvin 0.1.2 as **ZIP**](https://github.com/orthes/marvin/releases/download/0.1.2/marvin.zip).
 
-# Configuring a Web Server
+## Configuring a Web Server
 
 Configure virtual host in Apache:
 
@@ -51,5 +51,6 @@ Configure virtual host in Apache:
 ```
 
 If you use Nginx, or want to see more options also for Apache, go to [Symfony docs - Configuring a Web Server](http://symfony.com/doc/current/cookbook/configuration/web_server_configuration.html#web-server-nginx).
+
 --
 [« Home](https://github.com/orthes/marvin/wiki) | [Folder Structure »](https://github.com/orthes/marvin/wiki/Folder-Structure)
