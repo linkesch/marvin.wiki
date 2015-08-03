@@ -1,3 +1,4 @@
 - [Home](https://github.com/orthes/marvin/wiki)
 - [Installation](https://github.com/orthes/marvin/wiki/Installation)
 - [Folder Structure](https://github.com/orthes/marvin/wiki/Folder-Structure)
+- [Configuration](https://github.com/orthes/marvin/wiki/Configuration)
