@@ -1,0 +1,28 @@
+## Via Composer
+
+The **recommended** way to start with Marvin is via Composer:
+
+1. Install [Composer](https://getcomposer.org)
+2. Create in your project folder file **composer.json** with this content:
+```
+{
+  "require": {
+    "marvin/marvin": "~0.1"
+  },
+  "scripts": {
+    "post-package-install": "Marvin\\Marvin\\Install::postPackageInstall"
+  }
+}
+```
+3. Run ```composer install``` command
+4. Go to folder web/ which was automatically created (```cd web```)
+5. Run ```npm install``` command
+6. Run ```grunt install``` command
+
+That's it. Now you can visit your new website powered by Marvin in a browser. You will see, that it will
+automatically run final installation steps and you are ready to go.
+
+## Via an Archive
+
+The best way to download and install Marvin is via Composer (see above), but if you're not comfortable with it,
+you can start by downloading an archive with everything included: [Download Marvin 0.1.2 as **ZIP**](https://github.com/orthes/marvin/releases/download/0.1.2/marvin.zip).
