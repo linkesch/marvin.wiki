@@ -14,3 +14,6 @@ $config['theme'] = 'your-theme';
 All administration templates are grouped under ```admin``` theme.
 
 Maybe you don't like how ```/admin/pages``` looks like. You can copy original template from ```/vendor/marvin/pages/View/admin/pages/list.twig``` and paste it into ```/app/admin/pages/list.twig```. Here you can change it like you want.
+
+--
+[« Usage](https://github.com/orthes/marvin/wiki/Usage) | [Plugins »](https://github.com/orthes/marvin/wiki/Plugins)
