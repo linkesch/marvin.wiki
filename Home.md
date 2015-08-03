@@ -1,4 +1,4 @@
-Marvin is a micro CMS for PHP 5.3+ based on [Silex framework](http://silex.sensiolabs.org) which is build on the shoulders of Symfony2 and Pimple.
+Marvin is a micro CMS for PHP 5.3+ based on [Silex framework](http://silex.sensiolabs.org) which is build on the shoulders of [Symfony2](http://symfony.com/) and [Pimple](http://pimple.sensiolabs.org/).
 
 Marvin is developed with **Test Driven Development (TDD)** approach using [PHPUnit](http://phpunit.de) for testing backend and [QUnit](http://qunitjs.com) for testing JavaScript.
 
