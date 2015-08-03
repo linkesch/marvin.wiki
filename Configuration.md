@@ -38,6 +38,5 @@ $config['theme'] = 'default';
 $config['db']['path'] = $config['data_dir'] . ($config['env'] == 'test' ? '/test.db' : '/app.db');
 $config['db']['name'] = 'marvin';
 
-// Plugin initialization
-$config['plugins'] = array('pages', 'users');
+$config['plugins'] = array('pages', 'users'); // Plugin initialization
 ```
