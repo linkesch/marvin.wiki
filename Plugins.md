@@ -19,3 +19,6 @@ $config['plugins'] = array(
 Your plugin is ready to be used. Create a ```bootstrap.php``` file in the plugin's folder which will be an entry point for the plugin.
 
 To see, what is a common structure for a plugin, go see [Pages plugin](https://github.com/orthes/marvin-pages).
+
+--
+[« Themes](https://github.com/orthes/marvin/wiki/Themes)
