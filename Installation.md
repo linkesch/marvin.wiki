@@ -1,3 +1,8 @@
+## Requirements
+
+- PHP 5.3.3 and later
+- SQLite3 (or any other database supported by [Doctrine DBAL](http://docs.doctrine-project.org/projects/doctrine-dbal/en/latest/reference/configuration.html) - MySQL, PostgreSQL, Microsoft SQL Server, Oracle and more...)
+
 ## Via Composer
 
 The **recommended** way to start with Marvin is via Composer:
