@@ -10,3 +10,6 @@ Folder | Description
 /web/assets | Marvin's public assets - CSS, JavaScript, images...
 /web/node_modules | Installed Grunt tasks
 /web/uploads | A place for user uploaded files
+
+--
+[« Installation](https://github.com/orthes/marvin/wiki/Installation) | [Configuration »](https://github.com/orthes/marvin/wiki/Configuration)
