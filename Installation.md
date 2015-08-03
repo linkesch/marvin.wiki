@@ -31,3 +31,6 @@ automatically run final installation steps and you are ready to go.
 
 The best way to download and install Marvin is via Composer (see above), but if you're not comfortable with it,
 you can start by downloading an archive with everything included: [Download Marvin 0.1.2 as **ZIP**](https://github.com/orthes/marvin/releases/download/0.1.2/marvin.zip).
+
+--
+[« Home](https://github.com/orthes/marvin/wiki) | [Folder Structure »](https://github.com/orthes/marvin/wiki/Folder-Structure)
