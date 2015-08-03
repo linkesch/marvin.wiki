@@ -48,3 +48,6 @@ $app->get('/', function () use ($app) {
 })
 ->bind('admin_pages');
 ```
+
+--
+[« Configuration](https://github.com/orthes/marvin/wiki/Configuration) | [Themes »](https://github.com/orthes/marvin/wiki/Themes)
