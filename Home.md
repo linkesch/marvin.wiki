@@ -28,3 +28,7 @@ Plugins marked with an asterisk (*) are core necessary files needed for Marvin's
 - [Usage](https://github.com/orthes/marvin/wiki/Usage)
 - [Themes](https://github.com/orthes/marvin/wiki/Themes)
 - [Plugins](https://github.com/orthes/marvin/wiki/Plugins)
+
+--
+
+[Installation »](https://github.com/orthes/marvin/wiki/Installation)
