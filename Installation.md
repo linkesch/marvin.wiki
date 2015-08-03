@@ -14,7 +14,7 @@ The **recommended** way to start with Marvin is via Composer:
   }
 }
 ```
-3. Run ```composer install``` command
+3. Run ```composer install``` command. This will install Marvin core files and necessary [Pages](https://github.com/orthes/marvin-pages) and [Users](https://github.com/orthes/marvin-users) plugins.
 4. Go to folder web/ which was automatically created (```cd web```)
 5. Run ```npm install``` command
 6. Run ```grunt install``` command
