@@ -7,7 +7,7 @@ $app["debug"] = true;
 
 $config["website"]["name"] = "Marvin";
 $config["website"]["description"] = "Marvin is a micro CMS for PHP 5.3";
-$config["website"]["url"] = "http://marvin.linkesch.sk";
+$config["website"]["url"] = "http://marvin.linkesch.com";
 
 ```
 
