@@ -22,7 +22,7 @@ $config['env'] = isset($env) ? $env : 'prod'; // prod, test
 
 $config['website']['name'] = 'Marvin';
 $config['website']['description'] = 'Marvin is a micro CMS for PHP 5.3';
-$config['website']['url'] = 'http://marvin.linkesch.sk';
+$config['website']['url'] = 'http://marvin.linkesch.com';
 $config['website']['email'] = 'your@email.com';
 
 $config['base_dir'] = __DIR__.'/../../..'; // Relative to /vendor/marvin/marvin
